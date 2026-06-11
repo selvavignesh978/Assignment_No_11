@@ -19,9 +19,9 @@ const About = () => {
       
       <div className="contact-links">
         <h3>Contact Desk & Socials</h3>
-        <a href="#github" className="social-link">GitHub Repository</a>
-        <a href="#linkedIn" className="social-link">LinkedIn Network</a>
-        <a href="mailto:support@example.com" className="social-link">Email support</a>
+        <a href="https://github.com/dashboard" className="social-link">GitHub Repository</a>
+        <a href="https://www.linkedin/in/selvavignesh978" className="social-link">LinkedIn Network</a>
+        <a href="mailto:selvavignesh978@gmail.com" className="social-link">Email support</a>
       </div>
     </div>
   );
